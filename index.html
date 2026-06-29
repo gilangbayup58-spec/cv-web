@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio Gilang Bayu Pratama - Line Technician & Fullstack Developer | Engineering Mesin Dipping Solder & Web Development">
+    <meta name="keywords"
+        content="Line Technician, Dipping Solder, Engineering, Fullstack Developer, Portfolio, PT SGP Elektronik">
+    <meta name="author" content="Gilang Bayu Pratama">
+    <title>Gilang Bayu Pratama | Line Technician & Fullstack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Cursor Glow Effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>Gilang Bayu Pratama-<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="hero-greeting">👋 Halo, saya</span>
+                <h1 class="hero-name">
+                    <span class="name-line">Gilang Bayu Pratama</span>
+                    <span class="name-highlight">Line Technician & Developer</span>
+                </h1>
+                <p class="hero-desc">
+                    Seorang Line Technician berpengalaman di bidang mesin Dipping Solder
+                    dengan keahlian di electrical, electronic, dan troubleshooting mesin industri.
+                    Juga passionate di dunia programming dan web development sebagai Fullstack Developer.
+                </p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Hubungi Saya</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                    <a href="#experience" class="btn btn-outline">
+                        <span>Lihat Pengalaman</span>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="3">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Tahun Pengalaman</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="9">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Skill Certified</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="2">0</span>
+                        <span class="stat-label">Bidang Keahlian</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="profile-container">
+                    <div class="profile-ring"></div>
+                    <div class="profile-ring ring-2"></div>
+                    <div class="profile-image" id="profileImage">
+                        <!-- Profile photo placeholder - click to upload -->
+                        <div class="profile-placeholder" id="profilePlaceholder" style="display:none;">
+                            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.5">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                                <circle cx="12" cy="7" r="4" />
+                            </svg>
+                            <span>Klik untuk upload foto</span>
+                        </div>
+                        <img src="img/poto almet.jpeg" alt="Foto Profil Gilang Bayu Pratama" id="profileImg"
+                            style="display:block; object-fit: cover; width: 100%; height: 100%;">
+                    </div>
+                    <input type="file" id="profileUpload" accept="image/*" style="display:none;">
+
+                    <!-- Tagline di bawah foto profil -->
+                    <div class="profile-tagline">
+                        <p class="tagline-quote">"Menggabungkan presisi engineering dengan kreativitas coding"</p>
+                        <p class="tagline-sub">⚡ Technician by Profession · 💻 Developer by Passion</p>
+                    </div>
+
+                    <div class="profile-badge">
+                        <span class="badge-dot"></span>
+                        Available for hire
+                    </div>
+                </div>
+                <div class="floating-card card-1">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                    </svg>
+                    <span>Technician</span>
+                </div>
+                <div class="floating-card card-2">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="16 18 22 12 16 6" />
+                        <polyline points="8 6 2 12 8 18" />
+                    </svg>
+                    <span>Developer</span>
+                </div>
+                <div class="floating-card card-3">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="1" y="4" width="22" height="16" rx="2" ry="2" />
+                        <line x1="1" y1="10" x2="23" y2="10" />
+                    </svg>
+                    <span>Dipping Solder</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-dot"></div>
+            </div>
+            <span>Scroll ke bawah</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Tentang Saya</span>
+                <h2 class="section-title">Kenali Saya Lebih Dekat</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Saya adalah seorang <span class="text-gradient">Line Technician & Fullstack Developer</span>
+                    </h3>
+                    <p>
+                        Saya Gilang Bayu Pratama, seorang Line Technician di PT. SGP Elektronik Indonesia
+                        dengan spesialisasi pada mesin Dipping Solder. Sehari-hari saya menangani
+                        troubleshooting mesin, preventive maintenance, perubahan model, dan memastikan
+                        kualitas proses soldering pada jalur produksi elektronik.
+                    </p>
+                    <p>
+                        Di luar dunia engineering, saya juga memiliki passion yang besar di bidang
+                        pemrograman dan web development. Saya menguasai berbagai bahasa pemrograman
+                        dan framework untuk membangun aplikasi web fullstack. Kombinasi antara
+                        kemampuan teknis mesin dan programming menjadikan saya seorang profesional
+                        yang versatile dan problem-solver yang handal.
+                    </p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <span class="info-label">Nama Lengkap</span>
+                            <span class="info-value">Gilang Bayu Pratama</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Posisi</span>
+                            <span class="info-value">Line Technician</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Perusahaan</span>
+                            <span class="info-value">PT. SGP Elektronik Indonesia</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Departemen</span>
+                            <span class="info-value">CB Line</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">NIK</span>
+                            <span class="info-value">MAI 11080</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Lokasi</span>
+                            <span class="info-value">Indonesia</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">
+                        <span>Download CV</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                            <polyline points="7 10 12 15 17 10" />
+                            <line x1="12" y1="15" x2="12" y2="3" />
+                        </svg>
+                    </a>
+                </div>
+                <div class="about-visual">
+                    <div class="code-window">
+                        <div class="code-header">
+                            <div class="code-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="code-title">gilang_profile.json</span>
+                        </div>
+                        <div class="code-body">
+                            <pre><code>{
+  <span class="code-key">"name"</span>: <span class="code-string">"Gilang Bayu Pratama"</span>,
+  <span class="code-key">"role"</span>: [
+    <span class="code-string">"Line Technician"</span>,
+    <span class="code-string">"Fullstack Developer"</span>
+  ],
+  <span class="code-key">"company"</span>: <span class="code-string">"PT. SGP Elektronik"</span>,
+  <span class="code-key">"department"</span>: <span class="code-string">"CB Line"</span>,
+  <span class="code-key">"engineering_skills"</span>: [
+    <span class="code-string">"Dipping Solder Machine"</span>,
+    <span class="code-string">"Electrical & Electronic"</span>,
+    <span class="code-string">"Troubleshooting"</span>,
+    <span class="code-string">"Preventive Maintenance"</span>
+  ],
+  <span class="code-key">"dev_skills"</span>: [
+    <span class="code-string">"HTML/CSS/JS"</span>,
+    <span class="code-string">"Node.js"</span>,
+    <span class="code-string">"PHP/Laravel"</span>,
+    <span class="code-string">"Python"</span>
+  ],
+  <span class="code-key">"available"</span>: <span class="code-bool">true</span>
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Keahlian</span>
+                <h2 class="section-title">Skills & Kompetensi</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-grid">
+                <!-- Engineering Skills -->
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                        </svg>
+                        Engineering & Mesin
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-level="90">
+                            <div class="skill-info"><span>Dipping Solder Machine</span><span
+                                    class="skill-percent">90%</span></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="85">
+                            <div class="skill-info"><span>Electrical Basic Skill</span><span
+                                    class="skill-percent">85%</span></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="85">
+                            <div class="skill-info"><span>Electronic Basic Skill</span><span
+                                    class="skill-percent">85%</span></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="80">
+                            <div class="skill-info"><span>Troubleshooting Mesin</span><span
+                                    class="skill-percent">80%</span></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="85">
+                            <div class="skill-info"><span>Preventive Maintenance</span><span
+                                    class="skill-percent">85%</span></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="80">
+                            <div class="skill-info"><span>Soldering Manual</span><span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="75">
+                            <div class="skill-info"><span>Jig FCT Troubleshoot</span><span
+                                    class="skill-percent">75%</span></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="75">
+                            <div class="skill-info"><span>Change Model FCT Program</span><span
+                                    class="skill-percent">75%</span></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Programming Skills -->
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="16 18 22 12 16 6" />
+                            <polyline points="8 6 2 12 8 18" />
+                        </svg>
+                        Programming & Web Dev
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-level="85">
+                            <div class="skill-info"><span>HTML5 / CSS3</span><span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="80">
+                            <div class="skill-info"><span>JavaScript ES6+</span><span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="80">
+                            <div class="skill-info"><span>Node.js / Express</span><span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="80">
+                            <div class="skill-info"><span>PHP / Laravel</span><span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="75">
+                            <div class="skill-info"><span>Python</span><span class="skill-percent">75%</span></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="75">
+                            <div class="skill-info"><span>React.js / Vue.js</span><span class="skill-percent">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="80">
+                            <div class="skill-info"><span>MySQL / PostgreSQL</span><span
+                                    class="skill-percent">80%</span></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="70">
+                            <div class="skill-info"><span>REST API Design</span><span class="skill-percent">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Soft Skills -->
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="12" cy="12" r="3" />
+                            <path
+                                d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                        </svg>
+                        Tools & Soft Skills
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-level="85">
+                            <div class="skill-info"><span>MC, Tool & Equipment</span><span
+                                    class="skill-percent">85%</span></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="80">
+                            <div class="skill-info"><span>Change Model Machine</span><span
+                                    class="skill-percent">80%</span></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="75">
+                            <div class="skill-info"><span>Git & GitHub</span><span class="skill-percent">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="70">
+                            <div class="skill-info"><span>Docker & Deployment</span><span
+                                    class="skill-percent">70%</span></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="85">
+                            <div class="skill-info"><span>Problem Solving</span><span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-level="80">
+                            <div class="skill-info"><span>Team Collaboration</span><span
+                                    class="skill-percent">80%</span></div>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Capability Record Card -->
+            <div class="capability-card">
+                <div class="capability-header">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                        <polyline points="22 4 12 14.01 9 11.01" />
+                    </svg>
+                    <div>
+                        <h3>Operator Capability Record</h3>
+                        <p>PT. SGP Elektronik Indonesia - Certified Skills</p>
+                    </div>
+                </div>
+                <div class="capability-badges">
+                    <div class="cap-badge">
+                        <span class="cap-check">✓</span>
+                        <span>Electrical Basic Skill</span>
+                    </div>
+                    <div class="cap-badge">
+                        <span class="cap-check">✓</span>
+                        <span>Electronic Basic Skill</span>
+                    </div>
+                    <div class="cap-badge">
+                        <span class="cap-check">✓</span>
+                        <span>MC, Tool & Equipment</span>
+                    </div>
+                    <div class="cap-badge">
+                        <span class="cap-check">✓</span>
+                        <span>Change Model Dipping Machine</span>
+                    </div>
+                    <div class="cap-badge">
+                        <span class="cap-check">✓</span>
+                        <span>Troubleshoot Dipping Machine</span>
+                    </div>
+                    <div class="cap-badge">
+                        <span class="cap-check">✓</span>
+                        <span>Preventive Maintenance</span>
+                    </div>
+                    <div class="cap-badge">
+                        <span class="cap-check">✓</span>
+                        <span>Soldering Manual Skill</span>
+                    </div>
+                    <div class="cap-badge">
+                        <span class="cap-check">✓</span>
+                        <span>Jig FCT Troubleshoot</span>
+                    </div>
+                    <div class="cap-badge">
+                        <span class="cap-check">✓</span>
+                        <span>Change Model FCT Program</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Pengalaman</span>
+                <h2 class="section-title">Perjalanan Karir Saya</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="timeline" id="timeline">
+                <div class="timeline-item visible">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-badge">Des 2023 - Sekarang</div>
+                        <h3 class="timeline-title">Line Technician</h3>
+                        <h4 class="timeline-company">🏭 PT. SGP Elektronik Indonesia - Dept. CB Line</h4>
+                        <p class="timeline-desc">
+                            Bertanggung jawab sebagai teknisi lini produksi pada mesin Dipping Solder.
+                            Melakukan troubleshooting mesin, preventive maintenance, pergantian model mesin,
+                            dan memastikan kelancaran proses soldering pada PCB. Menangani Jig FCT troubleshoot
+                            dan perubahan program FCT untuk berbagai model produk elektronik.
+                        </p>
+                        <div class="timeline-tags">
+                            <span class="tag">Dipping Solder</span>
+                            <span class="tag">Electrical</span>
+                            <span class="tag">Electronic</span>
+                            <span class="tag">Maintenance</span>
+                            <span class="tag">FCT Program</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item visible">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-badge">2022 - 2023</div>
+                        <h3 class="timeline-title">Freelance Fullstack Developer</h3>
+                        <h4 class="timeline-company">💻 Freelance & Personal Projects</h4>
+                        <p class="timeline-desc">
+                            Mengembangkan berbagai website dan aplikasi web untuk klien.
+                            Membangun sistem backend yang efisien menggunakan Node.js dan Laravel.
+                            Merancang database dan REST API untuk berbagai kebutuhan bisnis,
+                            termasuk e-commerce dan sistem manajemen.
+                        </p>
+                        <div class="timeline-tags">
+                            <span class="tag">Node.js</span>
+                            <span class="tag">Laravel</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">REST API</span>
+                            <span class="tag">Vue.js</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item visible">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-badge">2021 - 2022</div>
+                        <h3 class="timeline-title">Self-Taught Developer</h3>
+                        <h4 class="timeline-company">📚 Belajar Mandiri & Online Course</h4>
+                        <p class="timeline-desc">
+                            Memulai perjalanan di dunia programming secara otodidak.
+                            Mempelajari HTML, CSS, JavaScript, dan berbagai framework backend.
+                            Membangun beberapa proyek personal untuk mengasah kemampuan coding
+                            dan memahami konsep fullstack development.
+                        </p>
+                        <div class="timeline-tags">
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">PHP</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Git</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Add Experience Button -->
+            <div class="add-experience-section">
+                <button class="btn btn-add" id="addExperienceBtn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="12" y1="5" x2="12" y2="19" />
+                        <line x1="5" y1="12" x2="19" y2="12" />
+                    </svg>
+                    <span>Tambah Pengalaman Baru</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Add Experience Modal -->
+    <div class="modal-overlay" id="experienceModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3>Tambah Pengalaman Kerja</h3>
+                <button class="modal-close" id="modalClose">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18" />
+                        <line x1="6" y1="6" x2="18" y2="18" />
+                    </svg>
+                </button>
+            </div>
+            <form id="experienceForm" class="modal-form">
+                <div class="form-group">
+                    <label for="expPeriod">Periode</label>
+                    <input type="text" id="expPeriod" placeholder="Contoh: 2023 - Sekarang" required>
+                </div>
+                <div class="form-group">
+                    <label for="expTitle">Posisi / Jabatan</label>
+                    <input type="text" id="expTitle" placeholder="Contoh: Line Technician" required>
+                </div>
+                <div class="form-group">
+                    <label for="expCompany">Perusahaan</label>
+                    <input type="text" id="expCompany" placeholder="Contoh: PT. SGP Elektronik Indonesia" required>
+                </div>
+                <div class="form-group">
+                    <label for="expDesc">Deskripsi Pekerjaan</label>
+                    <textarea id="expDesc" rows="4" placeholder="Jelaskan tanggung jawab dan pencapaian Anda..."
+                        required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="expTags">Teknologi/Skill (pisahkan dengan koma)</label>
+                    <input type="text" id="expTags" placeholder="Contoh: Dipping Solder, Electrical, Maintenance"
+                        required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>Simpan Pengalaman</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Work Gallery Section -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Galeri</span>
+                <h2 class="section-title">Dokumentasi Pengalaman Kerja</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">Foto-foto aktivitas kerja saya di bidang engineering mesin dipping solder
+                </p>
+            </div>
+
+            <!-- Pre-loaded Gallery -->
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item static-gallery" data-index="0">
+                    <img src="img/kerja 1.jpg" alt="Maintenance Mesin Dipping Solder" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-label">Maintenance Mesin Dipping Solder</span>
+                        <span class="gallery-sublabel">Proses perawatan dan pengecekan mesin produksi</span>
+                    </div>
+                </div>
+                <div class="gallery-item static-gallery" data-index="1">
+                    <img src="img/kerja 3.jpg" alt="Troubleshooting & Quality Control" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-label">Troubleshooting & QC</span>
+                        <span class="gallery-sublabel">Memastikan kualitas hasil operasional dan soldering</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional upload area -->
+            <div class="gallery-upload" id="galleryUploadArea">
+                <input type="file" id="galleryInput" accept="image/*" multiple style="display:none;">
+                <button class="btn btn-upload" id="uploadGalleryBtn">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                        <circle cx="8.5" cy="8.5" r="1.5" />
+                        <polyline points="21 15 16 10 5 21" />
+                    </svg>
+                    <span>Upload Foto Tambahan</span>
+                    <small>Klik atau drag & drop foto tambahan</small>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18" />
+                <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+        </button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 18 9 12 15 6" />
+            </svg>
+        </button>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="9 18 15 12 9 6" />
+            </svg>
+        </button>
+        <div class="lightbox-content">
+            <img src="" alt="Gallery Image" id="lightboxImg">
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+        </div>
+        <div class="lightbox-counter" id="lightboxCounter"></div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Kontak</span>
+                <h2 class="section-title">Mari Berkolaborasi</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Tertarik bekerja sama?</h3>
+                    <p>Saya terbuka untuk peluang baru baik di bidang engineering mesin industri maupun web development.
+                        Mari diskusikan bagaimana saya bisa berkontribusi di tim Anda.</p>
+                    <div class="contact-cards">
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <span class="contact-value">gilangbayu@engineer.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="contact-label">Telepon</span>
+                                <span class="contact-value">+62 812-3456-7890</span>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="contact-label">Lokasi</span>
+                                <span class="contact-value">Indonesia</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="GitHub">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contactName">Nama Lengkap</label>
+                                <input type="text" id="contactName" placeholder="Masukkan nama Anda" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactEmail">Email</label>
+                                <input type="email" id="contactEmail" placeholder="email@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Subjek</label>
+                            <input type="text" id="contactSubject" placeholder="Tentang apa?" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Pesan</label>
+                            <textarea id="contactMessage" rows="5" placeholder="Tulis pesan Anda di sini..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Kirim Pesan</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13" />
+                                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>GBP<span class="logo-bracket">/&gt;</span>
+                </div>
+                <p class="footer-text">Dibangun dengan ❤️ dan banyak ☕ | © 2024 Gilang Bayu Pratama. All rights
+                    reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12" />
+            </svg>
+        </div>
+        <span class="toast-message" id="toastMessage">Berhasil disimpan!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

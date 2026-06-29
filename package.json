@@ -1,0 +1,17 @@
+{
+  "name": "portfolio-abay",
+  "version": "1.0.0",
+  "description": "Portfolio Gilang Bayu Pratama",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server ./ -p 3000",
+    "dev": "npx http-server ./ -p 3000 -o"
+  },
+  "keywords": [
+    "portfolio",
+    "technician",
+    "developer"
+  ],
+  "author": "Gilang Bayu Pratama",
+  "license": "ISC"
+}
